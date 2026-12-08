@@ -3,15 +3,16 @@
 Writes one short joke about office life for the make.fun bounty of the
 same name: a twist the setup earns, in a voice that sounds like a real
 coworker, and no stock line everyone has already heard in a meeting.
-The setup promises a smooth ritual ("no blockers"); the punchline is
-that the ritual itself is where the blocker is found.
+The setup is the universal password-rotation ritual; the punchline is
+the incrementing digit -- the new password is the old one with a 2,
+and in three months it will be the old one with a 3.
 """
 
 import os
 
 LINE = (
-    "Our standup is the only meeting where fifteen people say "
-    "'no blockers' and then spend forty minutes discovering the blocker."
+    "IT made me reset my password again, so my new one is the old one "
+    "with a 2 at the end. In three months it will be the old one with a 3."
 )
 
 
